@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0; 
+    border: 0;
+    outline: none;
+    box-sizing: border-box; 
+
+
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #008B8B;
+}
+
+ .container{
+    position: relative; 
+    width: 400px;
+    height: 105px;
+    background: #fff;
+    padding: 28px 32px;
+    border-radius: 18px;
+    font-family: 'Roboto', sans-serif;
+    transition: 0.5s ease-out;
+
+
+ }
+
+ .caixa-busca{
+    width: 100%;
+    height: min-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ .caixa-busca input{
+    font-size: 25px;
+    color: #008B8B;
+    font-weight: 600;
+    text-transform:uppercase;
+    width: 80%;
+    padding-left: 32px;
+ }
+
+ .caixa-busca input::placeholder{
+    color: #008B8B;
+    font-weight: 500;
+    font-size: 14px;
+
+
+ }
+
+
+ .caixa-busca button{
+    width: 50px;
+    height: 50px;
+    background: #E0FFFF;
+    border-radius: 50%;
+    color: #008B8B;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+
+ }
+
+ .caixa-busca button:hover{
+    background: #2F4F4F;
+    color: #fff;
+ }
+
+ .caixa-busca i{
+    position: absolute;
+    font-size: 28px;
+    color: #008B8B;
+ }
+
+ .caixa-tempo{
+    text-align: center;
+ }
+
+ .caixa-tempo img{
+    width: 120px;      
+    margin-top: 20px;
+}
+
+ 
+
+ .caixa-tempo .temperatura{
+    font-size: 4rem;
+    position: relative;
+    font-weight: 800;
+    color: #008B8B;
+    margin-top: 100px;
+    margin-left: -16px;
+ }
+
+
+ .caixa-tempo .temperatura span{
+    font-size: 2rem;
+    position: absolute;
+    margin-left: 4px;
+ }
+
+ .caixa-tempo .descricao{
+    font-size: 22px;
+    font-weight: 500;
+    color: #008B8B;
+    text-transform: capitalize;
+ }
+
+ .detalhe-tempo{
+    display: flex;
+    justify-content: space-between; 
+    width: 100%;
+    margin-top: 30px;
+    align-items: center;
+ }
+ .detalhe-tempo .umidade, .detalhe-tempo .vento{
+   display: flex; 
+    align-items:center;  
+    width: 50%;
+    height: 100px;
+}
+   
+ 
+
+ .detalhe-tempo .umidade{
+    padding-left: 20px;
+    justify-content: flex-start;
+   
+ }
+
+ .detalhe-tempo .vento{
+    padding-right: 20px;
+    justify-content: flex-end;
+   
+}
+
+.detalhe-tempo i{
+    font-size: 28px;
+    color: #008B8B;
+    margin-right: 10px;
+    margin-top: 6px;
+
+}
+.detalhe-tempo span{
+    font-size: 18px;
+    font-weight: 500;
+    color: #008B8B;
+}
+
+.detalhe-tempo p{
+    font-size: 14px;
+    font-weight: 500;
+    color: #008B8B;
+    margin-top: 6px;
+}
+
+.nao-encontrado {
+    display: none;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.nao-encontrado img{
+    width: 60%;
+    max-width: 220px;
+    margin: 0 auto;
+    display: block;      
+    opacity: 0;
+    transform: scale(0.5);
+}
+
+.nao-encontrado p{
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 20px;
+    color: #008B8B;
+}
+
+.nao-encontrado.fadeIn img,
+.nao-encontrado.fadeIn p{
+    animation: fadeIn 0.5s forwards;
+}
+
+
+
+.caixa-tempo , .detalhe-tempo{
+    scale: 0;
+    opacity: 0; 
+
+}
+
+.fadeIn{
+  animation: 0.5s fadeIn forwards;
+  animation-delay: 0.5s;
+}
+
+
+@keyframes fadeIn{
+    to{
+        scale: 1;
+        opacity: 1;
+    }
+}
+
+ 
